@@ -1,0 +1,4 @@
+dspy-ai
+ollama
+fastapi
+uvicorn
